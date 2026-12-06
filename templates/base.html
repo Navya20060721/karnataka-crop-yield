@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Karnataka Crop Yield Predictor{% endblock %}</title>
+  <style>
+    :root { --green:#176b3a; --gold:#f2c94c; --cream:#f5f8f2; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Segoe UI,Arial,sans-serif; background:var(--cream); color:#18301f; }
+    header { padding:24px 16px; text-align:center; color:white; background:linear-gradient(120deg,#176b3a,#319b58); position:relative; }
+    header h1 { margin:0 0 6px; font-size:1.7rem; }
+    .userbar { position:absolute; right:16px; top:14px; font-size:.9rem; }
+    .userbar form { display:inline; }
+    .userbar button { width:auto; margin:0 0 0 8px; padding:6px 12px; background:rgba(255,255,255,.2); border:1px solid #fff; font-size:.85rem; }
+    main { max-width:980px; margin:24px auto; padding:0 16px; }
+    .card { background:white; border-radius:14px; padding:22px; margin-bottom:18px; box-shadow:0 8px 30px rgba(24,74,43,.10); }
+    .narrow { max-width:420px; margin:0 auto 18px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    label { display:block; margin-bottom:6px; font-size:.92rem; font-weight:650; }
+    input,select { width:100%; padding:10px 11px; border:1px solid #b7cabc; border-radius:8px; background:white; font-size:1rem; }
+    .field { margin-bottom:14px; }
+    button { width:100%; margin-top:18px; padding:12px; border:none; border-radius:8px; color:white; background:var(--green); font-size:1rem; font-weight:700; cursor:pointer; }
+    button:hover { background:#11582f; }
+    .flash { padding:12px 14px; border-radius:8px; margin-bottom:14px; }
+    .flash.error { background:#fdecea; border-left:5px solid #c62828; color:#8e1b1b; }
+    .flash.ok { background:#e8f5e9; border-left:5px solid #2e7d32; color:#1b5e20; }
+    .flash.warn { background:#fff8e1; border-left:5px solid #f9a825; color:#6d4c00; }
+    .result { border-left:5px solid var(--gold); }
+    .predictions { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+    .prediction { padding:16px; border-radius:10px; background:#edf7ef; }
+    .prediction strong { display:block; margin-top:5px; color:var(--green); font-size:1.5rem; }
+    .metrics { margin-top:14px; color:#4d6655; }
+    small { color:#64766b; }
+    a { color:var(--green); font-weight:600; }
+    @media (max-width:700px) { .grid,.predictions { grid-template-columns:1fr; } .userbar { position:static; margin-bottom:8px; } }
+  </style>
+</head>
+<body>
+  <header>
+    {% if current_user %}
+    <div class="userbar">Logged in as <b>{{ current_user }}</b>
+      <form method="post" action="{{ url_for('logout') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button type="submit">Logout</button></form>
+    </div>
+    {% endif %}
+    <h1>Karnataka Crop Yield Predictor</h1>
+    <div>Karnataka only • Linear Regression • Random Forest</div>
+  </header>
+  <main>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% for category, message in messages %}<div class="flash {{ category }} {% block flashclass %}narrow{% endblock %}">{{ message }}</div>{% endfor %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

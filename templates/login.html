@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Login - Karnataka Crop Yield Predictor{% endblock %}
+{% block content %}
+<section class="card narrow">
+  <h2>Login</h2>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <div class="field"><label for="username">Login ID</label><input id="username" name="username" value="{{ username }}" required autofocus></div>
+    <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" required></div>
+    <button type="submit">Login</button>
+  </form>
+  <p>New user? <a href="{{ url_for('register') }}">Create an account</a></p>
+</section>
+{% endblock %}

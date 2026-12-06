@@ -1,0 +1,91 @@
+District,Season,Rain_mm,Temp_C,Humidity_%
+Bagalkote,Kharif,740.9,25.27,76.1
+Bagalkote,Rabi,127.0,23.86,58.1
+Bagalkote,Summer,112.8,30.05,44.6
+Bengaluru Urban,Kharif,893.7,22.81,81.2
+Bengaluru Urban,Rabi,323.5,21.33,72.2
+Bengaluru Urban,Summer,207.2,25.27,60.0
+Bengaluru Rural,Kharif,872.8,22.97,79.6
+Bengaluru Rural,Rabi,354.0,21.1,72.4
+Bengaluru Rural,Summer,176.9,25.14,59.2
+Belagavi,Kharif,1540.2,22.4,88.3
+Belagavi,Rabi,123.9,21.47,66.6
+Belagavi,Summer,335.6,25.92,64.9
+Ballari,Kharif,700.2,26.42,71.7
+Ballari,Rabi,219.4,23.99,64.3
+Ballari,Summer,111.9,30.39,44.2
+Bidar,Kharif,1055.7,24.85,78.1
+Bidar,Rabi,44.5,22.4,59.5
+Bidar,Summer,30.1,30.29,36.3
+Vijayapura,Kharif,735.7,24.79,78.4
+Vijayapura,Rabi,100.5,23.75,56.7
+Vijayapura,Summer,110.7,30.62,40.2
+Chamarajanagar,Kharif,743.8,24.29,75.6
+Chamarajanagar,Rabi,258.8,23.0,69.8
+Chamarajanagar,Summer,273.1,26.18,62.8
+Chikkaballapur,Kharif,774.4,22.72,80.3
+Chikkaballapur,Rabi,343.4,20.83,72.8
+Chikkaballapur,Summer,155.9,25.32,56.7
+Chikmagalur,Kharif,1490.5,20.99,90.0
+Chikmagalur,Rabi,249.0,20.52,71.3
+Chikmagalur,Summer,249.9,23.68,69.6
+Chitradurga,Kharif,792.3,23.11,83.7
+Chitradurga,Rabi,261.4,21.95,67.6
+Chitradurga,Summer,126.3,26.59,59.2
+Dakshina Kannada,Kharif,2769.1,25.65,90.4
+Dakshina Kannada,Rabi,331.7,25.95,76.3
+Dakshina Kannada,Summer,814.8,27.62,81.4
+Davanagere,Kharif,1035.3,24.18,82.7
+Davanagere,Rabi,291.0,23.46,63.9
+Davanagere,Summer,164.2,27.73,60.5
+Dharwad,Kharif,1054.0,23.15,86.2
+Dharwad,Rabi,157.7,22.69,62.4
+Dharwad,Summer,276.2,26.93,62.7
+Gadag,Kharif,912.2,23.82,82.0
+Gadag,Rabi,173.7,22.59,63.5
+Gadag,Summer,191.1,27.77,55.9
+Kalaburagi,Kharif,863.5,25.73,76.3
+Kalaburagi,Rabi,47.0,24.2,53.9
+Kalaburagi,Summer,41.9,31.33,36.2
+Hassan,Kharif,1033.2,21.66,87.4
+Hassan,Rabi,229.2,21.11,72.0
+Hassan,Summer,295.4,24.26,70.4
+Haveri,Kharif,882.6,23.96,84.6
+Haveri,Rabi,230.4,23.03,65.5
+Haveri,Summer,250.5,27.4,63.9
+Kodagu,Kharif,2316.7,19.41,94.1
+Kodagu,Rabi,288.6,19.68,75.0
+Kodagu,Summer,568.2,21.34,81.8
+Kolar,Kharif,686.0,23.69,76.7
+Kolar,Rabi,362.0,20.99,76.1
+Kolar,Summer,150.3,25.42,59.7
+Koppal,Kharif,797.4,25.12,77.6
+Koppal,Rabi,173.4,23.27,63.4
+Koppal,Summer,144.8,28.83,52.0
+Mandya,Kharif,825.4,24.25,77.9
+Mandya,Rabi,319.5,22.8,69.8
+Mandya,Summer,239.3,26.48,62.1
+Mysuru,Kharif,817.6,23.31,82.5
+Mysuru,Rabi,362.7,22.19,72.7
+Mysuru,Summer,363.5,25.36,68.6
+Raichur,Kharif,809.2,26.42,74.6
+Raichur,Rabi,134.6,24.16,61.1
+Raichur,Summer,41.6,31.14,41.0
+Ramanagara,Kharif,912.9,23.96,79.1
+Ramanagara,Rabi,334.9,22.23,72.0
+Ramanagara,Summer,202.3,25.97,62.4
+Shivamogga,Kharif,1264.0,23.42,86.6
+Shivamogga,Rabi,323.2,23.02,67.3
+Shivamogga,Summer,193.1,26.65,67.8
+Tumakuru,Kharif,984.2,23.23,80.1
+Tumakuru,Rabi,314.0,21.66,70.0
+Tumakuru,Summer,176.6,25.88,57.8
+Udupi,Kharif,3159.8,25.66,90.6
+Udupi,Rabi,397.1,25.76,75.8
+Udupi,Summer,629.5,27.88,80.1
+Uttara Kannada,Kharif,2423.9,25.91,90.3
+Uttara Kannada,Rabi,228.2,25.37,74.8
+Uttara Kannada,Summer,233.8,28.53,77.8
+Yadgir,Kharif,906.7,26.3,75.2
+Yadgir,Rabi,54.6,24.33,57.1
+Yadgir,Summer,48.5,31.14,39.6

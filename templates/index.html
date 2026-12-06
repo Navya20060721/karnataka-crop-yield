@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <div class="grid">
+      <div><label for="district">District (Karnataka)</label>
+        <select id="district" name="district" required>{% for d in districts %}<option {{ 'selected' if form.get('district')==d }}>{{ d }}</option>{% endfor %}</select></div>
+      <div><label for="crop">Crop</label>
+        <select id="crop" name="crop" required>{% for c in crops %}<option {{ 'selected' if form.get('crop')==c }}>{{ c }}</option>{% endfor %}</select></div>
+      <div><label for="season">Season</label>
+        <select id="season" name="season" required>{% for s in seasons %}<option {{ 'selected' if form.get('season')==s }}>{{ s }}</option>{% endfor %}</select></div>
+      <div><label for="area">Area (hectares)</label><input id="area" name="area" type="number" min="1" step="any" value="{{ form.get('area', 1000) }}" required></div>
+      {% if use_weather %}
+      <div><label for="rain">Rainfall (mm)</label><input id="rain" name="rain" type="number" min="0" step="0.1" value="{{ form.get('rain', 600) }}" required></div>
+      <div><label for="temperature">Temperature (°C)</label><input id="temperature" name="temperature" type="number" step="0.1" value="{{ form.get('temperature', 25) }}" required></div>
+      <div><label for="humidity">Humidity (%)</label><input id="humidity" name="humidity" type="number" min="0" max="100" step="0.1" value="{{ form.get('humidity', 70) }}" required></div>
+      {% endif %}
+    </div>
+    <button type="submit">Predict Crop Yield</button>
+  </form>
+</section>
+
+{% if weather_note %}<section class="card flash warn">Rainfall / Temperature / Humidity boxes are hidden: {{ weather_note }}</section>{% endif %}
+{% if error %}<section class="card flash error">{{ error }}</section>{% endif %}
+{% if warning %}<section class="card flash warn">{{ warning }}</section>{% endif %}
+
+{% if result %}
+<section class="card result">
+  <h2>Predicted Crop Yield</h2>
+  <div class="predictions">
+    {% for name, value in result.items() %}
+    <div class="prediction">{{ name }}<strong>{{ value }} tonnes/hectare</strong></div>
+    {% endfor %}
+  </div>
+  <div class="metrics">
+    <h3>Model accuracy (tested on districts the model had never seen)</h3>
+    {% for name, v in metrics.items() %}<div><b>{{ name }}:</b> R² {{ v.r2 }}, MAE {{ v.mae }} t/ha</div>{% endfor %}
+    <small>Trained on {{ rows }} official records, Karnataka crop year 2021-22.</small>
+  </div>
+</section>
+{% endif %}
+{% if use_weather %}
+<script>
+  const D = {{ defaults|tojson }};
+  const f = id => document.getElementById(id);
+  function fill() {
+    const v = D[f('district').value + '|' + f('season').value];
+    if (v) { f('rain').value = v.Rain_mm; f('temperature').value = v.Temp_C; f('humidity').value = v['Humidity_%']; }
+  }
+  ['district','season'].forEach(id => f(id).addEventListener('change', fill));
+  {% if not form %}fill();{% endif %}
+</script>
+{% endif %}
+{% endblock %}
