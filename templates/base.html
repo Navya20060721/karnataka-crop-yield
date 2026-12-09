@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon-32.png') }}">
   <link rel="apple-touch-icon" href="{{ url_for('static', filename='apple-touch-icon.png') }}">
-  <link rel="manifest" href="{{ url_for('static', filename='manifest.webmanifest') }}">
+  <link rel="manifest" href="{{ url_for('manifest') }}">
   <meta name="theme-color" content="#176b3a">
   <title>{% block title %}Karnataka Crop Yield Predictor{% endblock %}</title>
   <style>
@@ -58,5 +58,8 @@
     {% endwith %}
     {% block content %}{% endblock %}
   </main>
+<script>
+    if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {})); }
+  </script>
 </body>
 </html>
