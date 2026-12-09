@@ -1,0 +1,20 @@
+{
+  "name": "YieldCast - Karnataka Crop Yield Predictor",
+  "short_name": "YieldCast",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fefef4",
+  "theme_color": "#176b3a",
+  "icons": [
+    {
+      "src": "/static/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
