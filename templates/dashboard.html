@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h2 style="margin-top:0">Dashboard</h2>
+  <div class="kpis">
+    <div class="kpi"><b>{{ kpi.rows }}</b>Records</div>
+    <div class="kpi"><b>{{ kpi.districts }}</b>Districts</div>
+    <div class="kpi"><b>{{ kpi.crops }}</b>Crops</div>
+    <div class="kpi"><b>{{ kpi.bestr2 }}</b>Best R&sup2; ({{ kpi.best }})</div>
+  </div>
+  <div class="charts">
+    <div class="chartbox"><h3>Top 10 districts: average yield (t/ha)</h3><canvas id="c1"></canvas></div>
+    <div class="chartbox"><h3>Top 10 crops: average yield (t/ha)</h3><canvas id="c2"></canvas></div>
+    <div class="chartbox"><h3>Average yield by season (t/ha)</h3><canvas id="c3"></canvas></div>
+    <div class="chartbox"><h3>Total area by crop (hectares)</h3><canvas id="c4"></canvas></div>
+    <div class="chartbox"><h3>Average yield by soil type (t/ha)</h3><canvas id="c5"></canvas></div>
+    <div class="chartbox"><h3>Number of districts having each soil</h3><canvas id="c6"></canvas></div>
+    <div class="chartbox"><h3>Model comparison: R&sup2; (higher is better)</h3><canvas id="c7"></canvas></div>
+    <div class="chartbox"><h3>Model comparison: MAE t/ha (lower is better)</h3><canvas id="c8"></canvas></div>
+  </div>
+  <small>Source: Karnataka 2021-22 crop statistics and the project soil dataset. Model scores are tested on unseen districts.</small>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+  const D = {{ data|tojson }};
+  const G = "#2f7d4f", O = "#d98e04", P = ["#2f7d4f","#d98e04","#8a5a44","#3b82a0","#7a9e3b"];
+  function bar(id, labels, values, colors, horizontal) {
+    if (typeof Chart === "undefined") return;
+    new Chart(document.getElementById(id), { type: "bar",
+      data: { labels, datasets: [{ data: values, backgroundColor: colors }] },
+      options: { indexAxis: horizontal ? "y" : "x", plugins: { legend: { display: false } }, responsive: true } });
+  }
+  bar("c1", D.district.labels, D.district.values, G, true);
+  bar("c2", D.crop.labels, D.crop.values, O, true);
+  bar("c3", D.season.labels, D.season.values, P, false);
+  bar("c4", D.area.labels, D.area.values, G, true);
+  bar("c5", D.soil.labels, D.soil.values, P, false);
+  bar("c6", D.soilcount.labels, D.soilcount.values, P, false);
+  bar("c7", D.models.labels, D.models.r2, [G, O], false);
+  bar("c8", D.models.labels, D.models.mae, [G, O], false);
+</script>
+{% endblock %}

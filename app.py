@@ -326,5 +326,35 @@ def index():
                            soils=info["soils"], form=form)
 
 
+@app.route("/dashboard")
+@login_required
+def dashboard():
+    models, metrics, features, info = get_state()
+    df, _, use_weather = load_data()
+    top = lambda ser, n=10: {"labels": [str(i) for i in ser.index[:n]], "values": [round(float(v), 2) for v in ser.values[:n]]}
+    by_district = df.groupby("District")["Yield"].mean().sort_values(ascending=False)
+    by_crop = df.groupby("Crop")["Yield"].mean().sort_values(ascending=False)
+    by_season = df.groupby("Season")["Yield"].mean().reindex(SEASONS).dropna()
+    area_crop = df.groupby("Crop")["Area_Ha"].sum().sort_values(ascending=False)
+    soil_avg = {}
+    for name, col in SOIL_FLAGS.items():
+        sub = df[df[col] == 1]
+        if len(sub):
+            soil_avg[name] = round(float(sub["Yield"].mean()), 2)
+    soil_count = {name: int(sum(name in v for v in info["soils"].values())) for name in SOIL_FLAGS}
+    data = {
+        "district": top(by_district), "crop": top(by_crop), "season": top(by_season, 3),
+        "area": top(area_crop, 8),
+        "soil": {"labels": list(soil_avg), "values": list(soil_avg.values())},
+        "soilcount": {"labels": list(soil_count), "values": list(soil_count.values())},
+        "models": {"labels": list(metrics), "r2": [m["r2"] for m in metrics.values()],
+                   "mae": [m["mae"] for m in metrics.values()]},
+    }
+    kpi = {"rows": len(df), "districts": df["District"].nunique(), "crops": df["Crop"].nunique(),
+           "best": max(metrics, key=lambda k: metrics[k]["r2"]),
+           "bestr2": max(m["r2"] for m in metrics.values())}
+    return render_template("dashboard.html", data=data, kpi=kpi)
+
+
 if __name__ == "__main__":
     app.run(debug=False)
