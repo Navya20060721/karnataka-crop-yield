@@ -27,6 +27,7 @@ from werkzeug.security import check_password_hash, generate_password_hash
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_FILE = BASE_DIR / "karnataka_crop_yield_2021_22.csv"
+SOIL_FILE = BASE_DIR / "karnataka_30_district_soil_dataset.csv"   # District, Soil_Name
 WEATHER_FILE = BASE_DIR / "weather_2021_22.csv"   # optional (District, Season, Rain_mm, Temp_C, Humidity)
 DB_FILE = Path(os.environ.get("DB_PATH", BASE_DIR / "users.db"))
 
@@ -55,6 +56,12 @@ app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SAMESITE="Lax")
 SEASONS = ["Kharif", "Rabi", "Summer"]
 CATEGORICAL = ["District", "Crop", "Season"]
 WEATHER_COLS = ["Rain_mm", "Temp_C", "Humidity_%"]
+# One 0/1 column per soil type. A district can have 1-3 soils, so each flag says
+# "this district has this soil".
+SOIL_FLAGS = {"Black soil": "Soil_Black", "Red soil": "Soil_Red",
+              "Lateritic soil": "Soil_Lateritic", "Coastal sandy soil": "Soil_Coastal",
+              "Forest/mountain soil": "Soil_Forest"}
+SOIL_COLS = list(SOIL_FLAGS.values())
 
 
 # ----------------------------------------------------------------- data + models
@@ -63,6 +70,13 @@ def load_data():
     df = df.rename(columns={"Area_ha": "Area_Ha"})
     df["Yield"] = df["Yield_kg_per_ha"] / 1000.0          # tonnes per hectare
     df["District"] = df["District"].str.strip()
+    soil = pd.read_csv(SOIL_FILE).dropna()
+    soil["District"] = soil["District"].str.strip()
+    soil["Soil_Name"] = soil["Soil_Name"].str.strip()
+    for name, col in SOIL_FLAGS.items():
+        soil[col] = (soil["Soil_Name"] == name).astype(int)
+    soil_flags = soil.groupby("District")[SOIL_COLS].max().reset_index()
+    df = df.merge(soil_flags, on="District", how="left")
     use_weather = False
     global WEATHER_NOTE
     WEATHER_NOTE = "File weather_2021_22.csv was not found in this folder. Run: python get_weather.py"
@@ -79,7 +93,7 @@ def load_data():
             df = df.drop(columns=WEATHER_COLS)
         else:
             WEATHER_NOTE = ""
-    features = CATEGORICAL + ["Area_Ha"] + (WEATHER_COLS if use_weather else [])
+    features = CATEGORICAL + ["Area_Ha"] + SOIL_COLS + (WEATHER_COLS if use_weather else [])
     df = df.dropna(subset=features + ["Yield"]).reset_index(drop=True)
     return df, features, use_weather
 
@@ -113,7 +127,10 @@ def train_all():
         metrics[name] = {"r2": round(r2_score(y, pred), 3),
                          "mae": round(mean_absolute_error(y, pred), 3)}
         model.fit(X, y)
+    soil_names = {d: [n for n, c in SOIL_FLAGS.items() if r[c] == 1]
+                  for d, r in df.groupby("District")[SOIL_COLS].max().iterrows()}
     info = {
+        "soils": soil_names,
         "rows": len(df),
         "districts": sorted(df["District"].unique()),
         "crops": sorted(df["Crop"].unique()),
@@ -292,6 +309,8 @@ def index():
                 sample["Humidity_%"] = float(form["humidity"])
                 if not 0 <= sample["Humidity_%"] <= 100:
                     raise ValueError("Humidity must be between 0 and 100.")
+            for name, col in SOIL_FLAGS.items():
+                sample[col] = 1 if name in info["soils"][district] else 0
             row = pd.DataFrame([sample])[features]
             result = {name: round(max(float(m.predict(row)[0]), 0), 3) for name, m in models.items()}
             if (district, crop, season) not in info["known"]:
@@ -304,11 +323,8 @@ def index():
                            seasons=SEASONS, result=result, error=error, warning=warning,
                            metrics=metrics, use_weather=info["use_weather"], rows=info["rows"], weather_note=WEATHER_NOTE,
                            defaults={f"{d}|{se}": v for (d, se), v in info["defaults"].items()},
-                           form=form)
+                           soils=info["soils"], form=form)
 
 
 if __name__ == "__main__":
-    print("Online website: https://karnataka-crop-yield.onrender.com")
     app.run(debug=False)
-
-

@@ -1,5 +1,0 @@
-__pycache__/
-.vscode/
-users.db
-*.db
-.secret_key
