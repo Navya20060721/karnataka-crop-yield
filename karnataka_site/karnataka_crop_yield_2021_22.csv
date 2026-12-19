@@ -1,0 +1,305 @@
+District,Crop,Season,Area_ha,Production_t,Yield_kg_per_ha
+Bagalkote,Maize,Kharif,62166,248852,4003
+Bengaluru Urban,Maize,Kharif,756,3993,5285
+Bengaluru Rural,Maize,Kharif,5157,18951,3675
+Belagavi,Maize,Kharif,138334,586397,4239
+Ballari,Maize,Kharif,207443,689335,3323
+Bidar,Maize,Kharif,673,1318,1957
+Vijayapura,Maize,Kharif,57926,184841,3191
+Chamarajanagar,Maize,Kharif,24803,95714,3859
+Chikkaballapur,Maize,Kharif,49798,131815,2647
+Chikmagalur,Maize,Kharif,9228,24933,2702
+Chitradurga,Maize,Kharif,105112,275078,2617
+Davanagere,Maize,Kharif,127101,447650,3522
+Dharwad,Maize,Kharif,52866,199834,3780
+Gadag,Maize,Kharif,97780,252860,2586
+Kalaburagi,Maize,Kharif,1792,5822,3248
+Hassan,Maize,Kharif,107503,390881,3636
+Haveri,Maize,Kharif,220392,617539,2802
+Kodagu,Maize,Kharif,2167,9124,4211
+Kolar,Maize,Kharif,1194,3857,3231
+Koppal,Maize,Kharif,99695,225212,2259
+Mandya,Maize,Kharif,4355,9499,2181
+Mysuru,Maize,Kharif,48533,162584,3350
+Raichur,Maize,Kharif,665,2298,3454
+Ramanagara,Maize,Kharif,3521,8497,2413
+Shivamogga,Maize,Kharif,45301,195789,4322
+Tumakuru,Maize,Kharif,29243,55123,1885
+Uttara Kannada,Maize,Kharif,7173,33891,4725
+Yadgir,Maize,Kharif,58,187,3231
+Bagalkote,Maize,Rabi,12403,46275,3731
+Bengaluru Urban,Maize,Rabi,5,18,3633
+Bengaluru Rural,Maize,Rabi,107,388,3633
+Belagavi,Maize,Rabi,48848,214492,4391
+Ballari,Maize,Rabi,5957,23752,3987
+Bidar,Maize,Rabi,172,623,3633
+Vijayapura,Maize,Rabi,5951,17899,3008
+Chamarajanagar,Maize,Rabi,5932,20797,3506
+Chikkaballapur,Maize,Rabi,1032,4889,4738
+Chikmagalur,Maize,Rabi,572,2079,3633
+Chitradurga,Maize,Rabi,7597,28967,3813
+Davanagere,Maize,Rabi,2436,8047,3303
+Dharwad,Maize,Rabi,7228,27660,3827
+Gadag,Maize,Rabi,7678,20056,2612
+Kalaburagi,Maize,Rabi,221,805,3633
+Hassan,Maize,Rabi,4678,10772,2303
+Haveri,Maize,Rabi,23080,72540,3143
+Kolar,Maize,Rabi,486,1766,3633
+Koppal,Maize,Rabi,8231,21681,2634
+Mandya,Maize,Rabi,807,2930,3633
+Mysuru,Maize,Rabi,6093,18022,2958
+Raichur,Maize,Rabi,977,3373,3452
+Ramanagara,Maize,Rabi,336,1221,3633
+Shivamogga,Maize,Rabi,416,1849,4451
+Tumakuru,Maize,Rabi,745,1300,1746
+Udupi,Maize,Rabi,52,189,3633
+Uttara Kannada,Maize,Rabi,1020,3706,3633
+Yadgir,Maize,Rabi,62,224,3633
+Bagalkote,Maize,Summer,5704,21982,3854
+Bengaluru Urban,Maize,Summer,19,66,3562
+Bengaluru Rural,Maize,Summer,67,237,3562
+Belagavi,Maize,Summer,11112,40104,3609
+Ballari,Maize,Summer,388,1382,3562
+Bidar,Maize,Summer,466,1662,3562
+Vijayapura,Maize,Summer,3095,8641,2792
+Chamarajanagar,Maize,Summer,3566,12703,3562
+Chikkaballapur,Maize,Summer,1740,6196,3562
+Chikmagalur,Maize,Summer,61,216,3562
+Chitradurga,Maize,Summer,1551,5526,3562
+Davanagere,Maize,Summer,1053,3749,3562
+Dharwad,Maize,Summer,466,1859,3986
+Gadag,Maize,Summer,347,1236,3562
+Kalaburagi,Maize,Summer,123,440,3562
+Hassan,Maize,Summer,479,1707,3562
+Haveri,Maize,Summer,10333,36807,3562
+Kolar,Maize,Summer,789,2810,3562
+Koppal,Maize,Summer,746,2656,3562
+Mandya,Maize,Summer,1494,5320,3562
+Mysuru,Maize,Summer,952,3390,3562
+Raichur,Maize,Summer,5,17,3562
+Ramanagara,Maize,Summer,118,419,3562
+Shivamogga,Maize,Summer,7672,27329,3562
+Tumakuru,Maize,Summer,244,869,3562
+Uttara Kannada,Maize,Summer,710,2527,3562
+Yadgir,Maize,Summer,35,126,3562
+Bagalkote,Wheat,Rabi,31231,58557,1875
+Bengaluru Urban,Wheat,Rabi,2,3,1287
+Belagavi,Wheat,Rabi,52151,80938,1552
+Ballari,Wheat,Rabi,57,172,3034
+Bidar,Wheat,Rabi,11756,12203,1038
+Vijayapura,Wheat,Rabi,25333,21482,848
+Chamarajanagar,Wheat,Rabi,10,13,1287
+Chikkaballapur,Wheat,Rabi,5,6,1287
+Chikmagalur,Wheat,Rabi,2,3,1287
+Chitradurga,Wheat,Rabi,82,82,991
+Davanagere,Wheat,Rabi,151,194,1287
+Dharwad,Wheat,Rabi,20394,18028,884
+Gadag,Wheat,Rabi,16298,12110,743
+Kalaburagi,Wheat,Rabi,6282,7588,1208
+Hassan,Wheat,Rabi,7,9,1287
+Haveri,Wheat,Rabi,297,226,762
+Kolar,Wheat,Rabi,1,1,1287
+Koppal,Wheat,Rabi,773,455,589
+Mandya,Wheat,Rabi,1,1,1287
+Mysuru,Wheat,Rabi,1,1,1287
+Raichur,Wheat,Rabi,88,114,1287
+Ramanagara,Wheat,Rabi,19,24,1287
+Tumakuru,Wheat,Rabi,2,3,1287
+Yadgir,Wheat,Rabi,110,131,1189
+Bagalkote,Ragi,Kharif,60,79,1322
+Bengaluru Urban,Ragi,Kharif,17822,30351,1703
+Bengaluru Rural,Ragi,Kharif,65233,113570,1741
+Belagavi,Ragi,Kharif,1282,1702,1328
+Ballari,Ragi,Kharif,14152,15497,1095
+Bidar,Ragi,Kharif,48,63,1322
+Vijayapura,Ragi,Kharif,53,70,1322
+Chamarajanagar,Ragi,Kharif,6758,8576,1269
+Chikkaballapur,Ragi,Kharif,39786,61788,1553
+Chikmagalur,Ragi,Kharif,53654,55103,1027
+Chitradurga,Ragi,Kharif,42201,36799,872
+Davanagere,Ragi,Kharif,10730,16471,1535
+Dharwad,Ragi,Kharif,31,41,1322
+Gadag,Ragi,Kharif,57,75,1322
+Kalaburagi,Ragi,Kharif,42,56,1322
+Hassan,Ragi,Kharif,94965,69040,727
+Haveri,Ragi,Kharif,89,77,860
+Kodagu,Ragi,Kharif,18,23,1322
+Kolar,Ragi,Kharif,55755,99467,1784
+Koppal,Ragi,Kharif,67,88,1322
+Mandya,Ragi,Kharif,56207,73069,1300
+Mysuru,Ragi,Kharif,56925,89657,1575
+Raichur,Ragi,Kharif,97,128,1322
+Ramanagara,Ragi,Kharif,73155,129704,1773
+Shivamogga,Ragi,Kharif,408,603,1479
+Tumakuru,Ragi,Kharif,161274,190464,1181
+Udupi,Ragi,Kharif,1,1,1322
+Uttara Kannada,Ragi,Kharif,4,5,1322
+Yadgir,Ragi,Kharif,9,12,1322
+Bagalkote,Ragi,Rabi,36,49,1348
+Bengaluru Urban,Ragi,Rabi,112,151,1348
+Bengaluru Rural,Ragi,Rabi,327,441,1348
+Belagavi,Ragi,Rabi,68,91,1348
+Ballari,Ragi,Rabi,19559,28673,1466
+Bidar,Ragi,Rabi,17,22,1348
+Vijayapura,Ragi,Rabi,86,116,1348
+Chamarajanagar,Ragi,Rabi,133,180,1348
+Chikkaballapur,Ragi,Rabi,1812,2443,1348
+Chikmagalur,Ragi,Rabi,921,1242,1348
+Chitradurga,Ragi,Rabi,3216,5802,1804
+Davanagere,Ragi,Rabi,9374,12158,1297
+Dharwad,Ragi,Rabi,53,71,1348
+Gadag,Ragi,Rabi,42,57,1348
+Kalaburagi,Ragi,Rabi,84,114,1348
+Hassan,Ragi,Rabi,6347,6252,985
+Haveri,Ragi,Rabi,189,255,1348
+Kolar,Ragi,Rabi,208,280,1348
+Koppal,Ragi,Rabi,26,36,1348
+Mandya,Ragi,Rabi,4053,5739,1416
+Mysuru,Ragi,Rabi,35004,45925,1312
+Raichur,Ragi,Rabi,53,71,1348
+Ramanagara,Ragi,Rabi,371,501,1348
+Shivamogga,Ragi,Rabi,1,1,1348
+Tumakuru,Ragi,Rabi,19,25,1348
+Uttara Kannada,Ragi,Rabi,3,4,1348
+Yadgir,Ragi,Rabi,64,86,1348
+Bengaluru Urban,Ragi,Summer,10,18,1803
+Bengaluru Rural,Ragi,Summer,25,44,1803
+Belagavi,Ragi,Summer,32,58,1803
+Ballari,Ragi,Summer,2798,4272,1527
+Bidar,Ragi,Summer,4,7,1803
+Chamarajanagar,Ragi,Summer,91,178,1958
+Chikkaballapur,Ragi,Summer,1629,2937,1803
+Chikmagalur,Ragi,Summer,36,65,1803
+Chitradurga,Ragi,Summer,2784,5644,2027
+Davanagere,Ragi,Summer,780,1406,1803
+Kalaburagi,Ragi,Summer,13,23,1803
+Hassan,Ragi,Summer,131,237,1803
+Haveri,Ragi,Summer,36,65,1803
+Kolar,Ragi,Summer,179,323,1803
+Koppal,Ragi,Summer,4,7,1803
+Mandya,Ragi,Summer,3323,6052,1821
+Mysuru,Ragi,Summer,496,971,1958
+Raichur,Ragi,Summer,2,4,1803
+Ramanagara,Ragi,Summer,274,495,1803
+Shivamogga,Ragi,Summer,46,83,1803
+Tumakuru,Ragi,Summer,490,883,1803
+Yadgir,Ragi,Summer,1,2,1803
+Bagalkote,Rice,Kharif,34,95,2774
+Bengaluru Urban,Rice,Kharif,198,560,2829
+Bengaluru Rural,Rice,Kharif,159,357,2249
+Belagavi,Rice,Kharif,55958,173302,3097
+Ballari,Rice,Kharif,103066,402363,3904
+Bidar,Rice,Kharif,602,1008,1675
+Vijayapura,Rice,Kharif,125,388,3097
+Chamarajanagar,Rice,Kharif,8163,22913,2807
+Chikkaballapur,Rice,Kharif,3557,10175,2860
+Chikmagalur,Rice,Kharif,10524,26464,2515
+Chitradurga,Rice,Kharif,1223,2302,1882
+Dakshina Kannada,Rice,Kharif,6139,18016,2935
+Davanagere,Rice,Kharif,66436,249969,3763
+Dharwad,Rice,Kharif,12788,16172,1265
+Gadag,Rice,Kharif,3474,7814,2249
+Kalaburagi,Rice,Kharif,8728,35098,4021
+Hassan,Rice,Kharif,34413,79877,2321
+Haveri,Rice,Kharif,31076,51964,1672
+Kodagu,Rice,Kharif,19801,52380,2645
+Kolar,Rice,Kharif,3860,7812,2024
+Koppal,Rice,Kharif,57946,194102,3350
+Mandya,Rice,Kharif,55751,168081,3015
+Mysuru,Rice,Kharif,79937,251926,3152
+Raichur,Rice,Kharif,186825,582937,3120
+Ramanagara,Rice,Kharif,2974,8344,2805
+Shivamogga,Rice,Kharif,73635,194838,2646
+Tumakuru,Rice,Kharif,2989,7209,2412
+Udupi,Rice,Kharif,36987,110499,2987
+Uttara Kannada,Rice,Kharif,44500,97296,2186
+Yadgir,Rice,Kharif,95695,346206,3618
+Chamarajanagar,Rice,Rabi,809,1784,2204
+Dakshina Kannada,Rice,Rabi,1104,3079,2788
+Mandya,Rice,Rabi,404,994,2463
+Udupi,Rice,Rabi,5682,15177,2671
+Uttara Kannada,Rice,Rabi,620,1473,2375
+Yadgir,Rice,Rabi,558,975,1748
+Bagalkote,Rice,Summer,3,9,3079
+Bengaluru Urban,Rice,Summer,73,223,3079
+Bengaluru Rural,Rice,Summer,30,94,3079
+Belagavi,Rice,Summer,170,522,3079
+Ballari,Rice,Summer,73914,262623,3553
+Bidar,Rice,Summer,122,374,3079
+Vijayapura,Rice,Summer,33,103,3079
+Chamarajanagar,Rice,Summer,1335,3110,2330
+Chikkaballapur,Rice,Summer,3159,9377,2969
+Chikmagalur,Rice,Summer,324,1028,3168
+Chitradurga,Rice,Summer,328,607,1848
+Dakshina Kannada,Rice,Summer,7,21,3079
+Davanagere,Rice,Summer,53909,180829,3354
+Dharwad,Rice,Summer,33,103,3079
+Gadag,Rice,Summer,2651,5886,2220
+Kalaburagi,Rice,Summer,4483,15030,3353
+Hassan,Rice,Summer,250,567,2268
+Haveri,Rice,Summer,11315,34839,3079
+Kodagu,Rice,Summer,8,16,2047
+Kolar,Rice,Summer,1118,4134,3697
+Koppal,Rice,Summer,48244,158610,3288
+Mandya,Rice,Summer,16667,51449,3087
+Mysuru,Rice,Summer,13535,39027,2883
+Raichur,Rice,Summer,146926,466477,3175
+Ramanagara,Rice,Summer,139,379,2725
+Shivamogga,Rice,Summer,11686,32744,2802
+Tumakuru,Rice,Summer,270,794,2947
+Udupi,Rice,Summer,35,109,3079
+Uttara Kannada,Rice,Summer,399,1017,2549
+Yadgir,Rice,Summer,48951,84989,1736
+Bagalkote,Jowar,Kharif,1525,3167,2077
+Bengaluru Urban,Jowar,Kharif,923,1493,1617
+Bengaluru Rural,Jowar,Kharif,2520,4074,1617
+Belagavi,Jowar,Kharif,8676,16901,1948
+Ballari,Jowar,Kharif,9386,27577,2938
+Bidar,Jowar,Kharif,2189,2181,996
+Chamarajanagar,Jowar,Kharif,18792,21630,1151
+Chikkaballapur,Jowar,Kharif,2444,3952,1617
+Chikmagalur,Jowar,Kharif,1680,825,491
+Chitradurga,Jowar,Kharif,2740,5017,1831
+Davanagere,Jowar,Kharif,303,715,2360
+Dharwad,Jowar,Kharif,167,53,319
+Gadag,Jowar,Kharif,483,756,1564
+Kalaburagi,Jowar,Kharif,445,879,1975
+Hassan,Jowar,Kharif,1574,1585,1007
+Haveri,Jowar,Kharif,98,97,992
+Kodagu,Jowar,Kharif,1,2,1617
+Kolar,Jowar,Kharif,1319,2133,1617
+Koppal,Jowar,Kharif,1634,2852,1746
+Mysuru,Jowar,Kharif,5530,5082,919
+Raichur,Jowar,Kharif,2649,4283,1617
+Ramanagara,Jowar,Kharif,1696,2743,1617
+Shivamogga,Jowar,Kharif,15,24,1617
+Tumakuru,Jowar,Kharif,8404,13588,1617
+Uttara Kannada,Jowar,Kharif,90,146,1617
+Yadgir,Jowar,Kharif,96,155,1617
+Bagalkote,Jowar,Rabi,55421,70108,1265
+Bengaluru Urban,Jowar,Rabi,14,16,1130
+Bengaluru Rural,Jowar,Rabi,183,207,1130
+Belagavi,Jowar,Rabi,121600,151636,1247
+Ballari,Jowar,Rabi,14125,35863,2539
+Bidar,Jowar,Rabi,32427,29768,918
+Vijayapura,Jowar,Rabi,37742,28835,764
+Chamarajanagar,Jowar,Rabi,142,161,1130
+Chikkaballapur,Jowar,Rabi,762,862,1130
+Chikmagalur,Jowar,Rabi,2896,3130,1081
+Chitradurga,Jowar,Rabi,4048,2356,582
+Davanagere,Jowar,Rabi,2733,3444,1260
+Dharwad,Jowar,Rabi,37443,36582,977
+Gadag,Jowar,Rabi,39359,34163,868
+Kalaburagi,Jowar,Rabi,49664,59299,1194
+Hassan,Jowar,Rabi,106,56,532
+Haveri,Jowar,Rabi,68182,55295,811
+Kolar,Jowar,Rabi,200,226,1130
+Koppal,Jowar,Rabi,20108,14739,733
+Mandya,Jowar,Rabi,2,2,1130
+Mysuru,Jowar,Rabi,441,498,1130
+Raichur,Jowar,Rabi,39074,70528,1805
+Ramanagara,Jowar,Rabi,125,142,1130
+Shivamogga,Jowar,Rabi,143,162,1130
+Tumakuru,Jowar,Rabi,939,1061,1130
+Uttara Kannada,Jowar,Rabi,89,101,1130
+Yadgir,Jowar,Rabi,12453,11643,935

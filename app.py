@@ -308,4 +308,7 @@ def index():
 
 
 if __name__ == "__main__":
+    print("Online website: https://karnataka-crop-yield.onrender.com")
     app.run(debug=False)
+
+
